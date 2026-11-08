@@ -2,6 +2,10 @@
 
 This is an independent project my teacher suggested I try over my fall 2025 school break. Question: How does the energy in bipedal motion (using heartbeats as a stand-in for oxygen consumption) compare to the mechanical work predicted by physics?
 
+## Contributions and AI use
+
+I recorded the walking data in experiment.db and wrote the SQL queries (o2vwork.sql and o2vworkinterval.sql) myself, without AI assistance. This README was drafted with help from Claude Opus (Anthropic) and edited by me.
+
 ## Experiment
 
 Recorded two walking trials (about 320 m each) with GPS watch and heart rate monitor sampling at 1 Hz. Raw data in `experiment.db` as tables `test1` and `test2`: timestamps, coordinates, altitude, heart rate, and distance per sample columns.
